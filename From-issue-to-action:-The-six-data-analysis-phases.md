@@ -1,4 +1,4 @@
-**# Step 1: Ask**
+# **Step 1: Ask**
 * It’s impossible to solve a problem if you don’t know what it is. These are some things to consider:
 
 * Define the problem you’re trying to solve 
@@ -16,7 +16,7 @@
 
 * Now that I’ve identified the issues, how can I help the stakeholders resolve their questions?
 
-**# Step 2: Prepare **
+# **Step 2: Prepare**
 You will decide what data you need to collect in order to answer your questions and how to organize it so that it is useful. You might use your business task to decide: 
 
 * What metrics to measure
@@ -30,7 +30,7 @@ You will decide what data you need to collect in order to answer your questions 
 
 * What research do I need to do?
 
-**# Step 3: Process**
+# **Step 3: Process**
 Clean data is the best data and you will need to clean up your data to get rid of any possible errors, inaccuracies, or inconsistencies. This might mean:
 
 * Using spreadsheet functions to find incorrectly entered data 
@@ -46,7 +46,7 @@ Clean data is the best data and you will need to clean up your data to get rid o
 
 * How can I clean my data so the information I have is more consistent?
 
-**# Step 4: Analyze **
+# **Step 4: Analyze **
 You will want to think analytically about your data. At this stage, you might sort and format your data to make it easier to: 
 
 * Perform calculations
@@ -62,7 +62,7 @@ You will want to think analytically about your data. At this stage, you might so
 
 * Who needs my company’s product or service? What type of person is most likely to use it?
 
-**# Step 5: Share**
+# **Step 5: Share**
 Everyone shares their results differently so be sure to summarize your results with clear and enticing visuals of your analysis using data via tools like graphs or dashboards. This is your chance to show the stakeholders you have solved their problem and how you got there. Sharing will certainly help your team:  
 
 * Make better decisions
